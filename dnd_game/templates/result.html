@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Фінал</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="box">
+    <h2>Результат битви</h2>
+
+    <p><strong>Сторона:</strong> {{ side }}</p>
+    <p><strong>Артефакт:</strong> {{ item }}</p>
+    <p><strong>Аксесуар:</strong> {{ acsesory }}</p>
+
+    <p class="final">{{ final }}</p>
+
+    <a href="/" class="btn">Грати знову</a>
+</div>
+</body>
+</html>
+
+<div class="box">
+    <h1>Твій шлях підійшов до кінця</h1>
+    <p>Все почалося, коли ти обрав сторону <strong>{{ side }}</strong>.</p>
+    <p>На дорозі до істини <strong>{{ traveler_dec }}</strong>, що стало першим кроком до твого справжнього "Я".</p>
+    <p>Ти подолав випробування лісу, де <strong>{{ trial_dec }}</strong>, тримаючи в руках <strong>{{ item }}</strong>.</p>
+    <p>Твій супутник, <strong>{{ ally }}</strong>, дивиться на тебе з {% if score > 0 %}надією{% else %}жахом{% endif %}.</p>
+    
+    
+</div>

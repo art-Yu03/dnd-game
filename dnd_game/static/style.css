@@ -1,0 +1,83 @@
+body {
+    background-image: url("fon.png");
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+.body {
+    background-image: url("traveler.png");
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    
+}
+    
+.body2 {
+    background-image: url("trail.png");
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    
+}
+
+.box {
+    background: #2f2f4f;
+    padding: 40px;
+    margin: 100px auto;
+    width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px black;
+}
+
+.box2 {
+    background: #66669f;
+    padding: 8px;
+    margin: 10px auto;
+    width: 1000px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px black;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.light {
+    background: gold;
+    color: black;
+}
+
+.dark {
+    background: black;
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: crimson;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+table {
+    margin: 0 auto;
+}
+
+th {
+    padding: 10px;
+}
+
+.final {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
